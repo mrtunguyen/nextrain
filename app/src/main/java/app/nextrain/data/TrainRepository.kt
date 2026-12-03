@@ -1,4 +1,4 @@
-package app.prochaintrain.data
+package app.nextrain.data
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async

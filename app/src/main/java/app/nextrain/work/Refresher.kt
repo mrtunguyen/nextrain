@@ -1,14 +1,14 @@
-package app.prochaintrain.work
+package app.nextrain.work
 
 import android.content.Context
-import app.prochaintrain.alerts.AlertEngine
-import app.prochaintrain.alerts.Notifier
-import app.prochaintrain.alerts.TripAlertState
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.Store
-import app.prochaintrain.data.TrainRepository
-import app.prochaintrain.data.Trip
-import app.prochaintrain.widget.TrainWidget
+import app.nextrain.alerts.AlertEngine
+import app.nextrain.alerts.Notifier
+import app.nextrain.alerts.TripAlertState
+import app.nextrain.data.Board
+import app.nextrain.data.Store
+import app.nextrain.data.TrainRepository
+import app.nextrain.data.Trip
+import app.nextrain.widget.TrainWidget
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope

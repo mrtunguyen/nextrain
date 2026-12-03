@@ -1,4 +1,4 @@
-package app.prochaintrain.data
+package app.nextrain.data
 
 import kotlinx.serialization.Serializable
 import java.time.Instant

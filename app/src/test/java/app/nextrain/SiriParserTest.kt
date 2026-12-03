@@ -1,7 +1,7 @@
-package app.prochaintrain
+package app.nextrain
 
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.SiriParser
+import app.nextrain.data.Departure
+import app.nextrain.data.SiriParser
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

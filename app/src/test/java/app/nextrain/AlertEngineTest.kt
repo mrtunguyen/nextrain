@@ -1,15 +1,15 @@
-package app.prochaintrain
+package app.nextrain
 
-import app.prochaintrain.alerts.AlertEngine
-import app.prochaintrain.alerts.AlertEvent
-import app.prochaintrain.alerts.TripAlertState
-import app.prochaintrain.data.AlertPrefs
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Provider
-import app.prochaintrain.data.Station
-import app.prochaintrain.data.Trip
-import app.prochaintrain.data.TripPicker
+import app.nextrain.alerts.AlertEngine
+import app.nextrain.alerts.AlertEvent
+import app.nextrain.alerts.TripAlertState
+import app.nextrain.data.AlertPrefs
+import app.nextrain.data.Board
+import app.nextrain.data.Departure
+import app.nextrain.data.Provider
+import app.nextrain.data.Station
+import app.nextrain.data.Trip
+import app.nextrain.data.TripPicker
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

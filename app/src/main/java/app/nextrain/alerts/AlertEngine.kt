@@ -1,9 +1,9 @@
-package app.prochaintrain.alerts
+package app.nextrain.alerts
 
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Trip
-import app.prochaintrain.data.parisTime
+import app.nextrain.data.Board
+import app.nextrain.data.Departure
+import app.nextrain.data.Trip
+import app.nextrain.data.parisTime
 import kotlinx.serialization.Serializable
 import kotlin.math.abs
 

@@ -1,4 +1,4 @@
-package app.prochaintrain.work
+package app.nextrain.work
 
 import android.app.AlarmManager
 import android.app.PendingIntent

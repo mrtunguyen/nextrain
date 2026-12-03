@@ -58,7 +58,7 @@
     <string name="home_keys_missing">Les horaires en temps réel nécessitent une clé d\'API gratuite. Une minute suffit pour l\'obtenir.</string>
     <string name="open_settings">Ajouter une clé d\'API</string>
     <string name="home_widget_title">Affichez-le sur votre écran d\'accueil</string>
-    <string name="home_widget_text">Appuyez longuement sur l\'écran d\'accueil, choisissez Widgets, puis Prochain Train. Touchez le nom du trajet sur le widget pour passer d\'un trajet à l\'autre.</string>
+    <string name="home_widget_text">Appuyez longuement sur l\'écran d\'accueil, choisissez Widgets, puis Nextrain. Touchez le nom du trajet sur le widget pour passer d\'un trajet à l\'autre.</string>
     <string name="add_widget">Ajouter le widget</string>
     <string name="provider_sncf">SNCF · toute la France</string>
     <string name="provider_idfm">Île-de-France · RER, métro, Transilien</string>

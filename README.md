@@ -1,4 +1,4 @@
-# Prochain Train
+# Nextrain
 
 An Android app with a home-screen widget that shows the next train for your regular trip in France, and notifies you when it is time to leave, when the train is late or cancelled, and when its platform is announced.
 
@@ -18,7 +18,7 @@ An Android app with a home-screen widget that shows the next train for your regu
    - Île-de-France Mobilités: create an account on <https://prim.iledefrance-mobilites.fr>, then *Mes jetons d'authentification*.
 2. Open the app, go to **Settings**, paste the key and press **Test**.
 3. **Add a trip**: pick the departure and arrival stations, the days and hours you usually travel, and the alerts you want.
-4. **Add the widget**: press *Add widget* in the app, or long-press the home screen → Widgets → Prochain Train.
+4. **Add the widget**: press *Add widget* in the app, or long-press the home screen → Widgets → Nextrain.
 
 Save two trips (to work, back home) and the widget shows whichever matches the time of day. Tap the trip name on the widget to switch by hand, the arrow to refresh, anywhere else to open the app.
 
@@ -64,7 +64,7 @@ Needs JDK 17+ and the Android SDK (platform 36). Or open the folder in Android S
 ## How it is organised
 
 ```
-app/src/main/java/app/prochaintrain/
+app/src/main/java/app/nextrain/
   data/     Models, storage, the API client and the two response parsers
   alerts/   AlertEngine decides what deserves a notification; Notifier shows it
   work/     Refresher (one pass of the background loop), Scheduler (15-min work + alarm)

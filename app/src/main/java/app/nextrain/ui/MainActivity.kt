@@ -1,4 +1,4 @@
-package app.prochaintrain.ui
+package app.nextrain.ui
 
 import android.Manifest
 import android.app.Application
@@ -34,18 +34,18 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.compose.viewModel
-import app.prochaintrain.alerts.Notifier
-import app.prochaintrain.data.ApiException
-import app.prochaintrain.data.BoardError
-import app.prochaintrain.data.Provider
-import app.prochaintrain.data.Snapshot
-import app.prochaintrain.data.Station
-import app.prochaintrain.data.Store
-import app.prochaintrain.data.TrainRepository
-import app.prochaintrain.data.Trip
-import app.prochaintrain.widget.TrainWidgetReceiver
-import app.prochaintrain.work.Refresher
-import app.prochaintrain.work.Scheduler
+import app.nextrain.alerts.Notifier
+import app.nextrain.data.ApiException
+import app.nextrain.data.BoardError
+import app.nextrain.data.Provider
+import app.nextrain.data.Snapshot
+import app.nextrain.data.Station
+import app.nextrain.data.Store
+import app.nextrain.data.TrainRepository
+import app.nextrain.data.Trip
+import app.nextrain.widget.TrainWidgetReceiver
+import app.nextrain.work.Refresher
+import app.nextrain.work.Scheduler
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn

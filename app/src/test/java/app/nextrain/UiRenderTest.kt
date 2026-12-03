@@ -1,4 +1,4 @@
-package app.prochaintrain
+package app.nextrain
 
 import android.app.Application
 import android.content.Context
@@ -15,18 +15,18 @@ import androidx.glance.appwidget.testing.unit.runGlanceAppWidgetUnitTest
 import androidx.glance.testing.unit.hasText
 import androidx.glance.testing.unit.hasTextEqualTo
 import androidx.test.core.app.ApplicationProvider
-import app.prochaintrain.alerts.clock
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.BoardError
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Provider
-import app.prochaintrain.data.Snapshot
-import app.prochaintrain.data.Station
-import app.prochaintrain.data.Trip
-import app.prochaintrain.ui.EditScreen
-import app.prochaintrain.ui.HomeScreen
-import app.prochaintrain.ui.SettingsScreen
-import app.prochaintrain.widget.WidgetContent
+import app.nextrain.alerts.clock
+import app.nextrain.data.Board
+import app.nextrain.data.BoardError
+import app.nextrain.data.Departure
+import app.nextrain.data.Provider
+import app.nextrain.data.Snapshot
+import app.nextrain.data.Station
+import app.nextrain.data.Trip
+import app.nextrain.ui.EditScreen
+import app.nextrain.ui.HomeScreen
+import app.nextrain.ui.SettingsScreen
+import app.nextrain.widget.WidgetContent
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

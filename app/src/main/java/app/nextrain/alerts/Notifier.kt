@@ -1,4 +1,4 @@
-package app.prochaintrain.alerts
+package app.nextrain.alerts
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -7,13 +7,13 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import androidx.core.app.NotificationCompat
-import app.prochaintrain.R
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Store
-import app.prochaintrain.data.Trip
-import app.prochaintrain.data.parisTime
-import app.prochaintrain.ui.MainActivity
-import app.prochaintrain.work.Scheduler
+import app.nextrain.R
+import app.nextrain.data.Departure
+import app.nextrain.data.Store
+import app.nextrain.data.Trip
+import app.nextrain.data.parisTime
+import app.nextrain.ui.MainActivity
+import app.nextrain.work.Scheduler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

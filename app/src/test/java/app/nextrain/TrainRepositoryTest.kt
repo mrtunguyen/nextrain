@@ -1,12 +1,12 @@
-package app.prochaintrain
+package app.nextrain
 
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.BoardError
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Provider
-import app.prochaintrain.data.Station
-import app.prochaintrain.data.TrainRepository
-import app.prochaintrain.data.Trip
+import app.nextrain.data.Board
+import app.nextrain.data.BoardError
+import app.nextrain.data.Departure
+import app.nextrain.data.Provider
+import app.nextrain.data.Station
+import app.nextrain.data.TrainRepository
+import app.nextrain.data.Trip
 import kotlinx.coroutines.runBlocking
 import okhttp3.OkHttpClient
 import okhttp3.mockwebserver.Dispatcher

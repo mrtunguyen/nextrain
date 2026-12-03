@@ -1,8 +1,8 @@
-package app.prochaintrain
+package app.nextrain
 
 import android.app.Application
-import app.prochaintrain.alerts.Notifier
-import app.prochaintrain.work.Scheduler
+import app.nextrain.alerts.Notifier
+import app.nextrain.work.Scheduler
 
 class TrainApp : Application() {
     override fun onCreate() {

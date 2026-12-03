@@ -1,4 +1,4 @@
-package app.prochaintrain.widget
+package app.nextrain.widget
 
 import android.content.Context
 import android.os.SystemClock
@@ -55,17 +55,17 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextDecoration
 import androidx.glance.text.TextStyle
-import app.prochaintrain.R
-import app.prochaintrain.alerts.clock
-import app.prochaintrain.data.Board
-import app.prochaintrain.data.BoardError
-import app.prochaintrain.data.Departure
-import app.prochaintrain.data.Store
-import app.prochaintrain.data.Trip
-import app.prochaintrain.data.TripPicker
-import app.prochaintrain.data.parisTime
-import app.prochaintrain.ui.MainActivity
-import app.prochaintrain.work.Scheduler
+import app.nextrain.R
+import app.nextrain.alerts.clock
+import app.nextrain.data.Board
+import app.nextrain.data.BoardError
+import app.nextrain.data.Departure
+import app.nextrain.data.Store
+import app.nextrain.data.Trip
+import app.nextrain.data.TripPicker
+import app.nextrain.data.parisTime
+import app.nextrain.ui.MainActivity
+import app.nextrain.work.Scheduler
 
 /** Day and night colours of the widget. The two used by the countdown also live in colors.xml. */
 private object Palette {

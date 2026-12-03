@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "app.prochaintrain"
+    namespace = "app.nextrain"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "app.prochaintrain"
+        applicationId = "app.nextrain"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Prochain Train</string>
+    <string name="app_name" translatable="false">Nextrain</string>
 
     <!-- Widget -->
     <string name="widget_name">Next train</string>
@@ -59,7 +59,7 @@
     <string name="home_keys_missing">Live train times need a free API key. It takes a minute to get one.</string>
     <string name="open_settings">Add API key</string>
     <string name="home_widget_title">Put it on your home screen</string>
-    <string name="home_widget_text">Long-press your home screen, choose Widgets, then Prochain Train. Tap the trip name on the widget to switch between your trips.</string>
+    <string name="home_widget_text">Long-press your home screen, choose Widgets, then Nextrain. Tap the trip name on the widget to switch between your trips.</string>
     <string name="add_widget">Add widget</string>
     <string name="provider_sncf">SNCF · all of France</string>
     <string name="provider_idfm">Paris region · RER, metro, Transilien</string>

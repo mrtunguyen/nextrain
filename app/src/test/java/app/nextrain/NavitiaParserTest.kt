@@ -1,6 +1,6 @@
-package app.prochaintrain
+package app.nextrain
 
-import app.prochaintrain.data.NavitiaParser
+import app.nextrain.data.NavitiaParser
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

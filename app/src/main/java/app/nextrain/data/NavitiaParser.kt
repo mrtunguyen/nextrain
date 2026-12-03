@@ -1,4 +1,4 @@
-package app.prochaintrain.data
+package app.nextrain.data
 
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray

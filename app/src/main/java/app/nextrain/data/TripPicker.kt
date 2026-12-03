@@ -1,4 +1,4 @@
-package app.prochaintrain.data
+package app.nextrain.data
 
 /** Chooses which saved trip a widget shows. */
 object TripPicker {
