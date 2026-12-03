@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget -->
+    <string name="widget_name">Prochain train</string>
+    <string name="widget_description">Le prochain train de votre trajet, avec compte à rebours, retards et voie.</string>
+    <string name="widget_no_trip">Ouvrez l\'appli pour ajouter un trajet</string>
+    <string name="widget_then">Puis</string>
+    <string name="widget_leaving">Départ imminent</string>
+    <string name="widget_in_format">dans %s</string>
+    <string name="widget_tomorrow">Demain</string>
+    <string name="widget_in_hours">dans %1$d h %2$02d</string>
+    <string name="widget_loading">Chargement…</string>
+    <string name="widget_updated">Mis à jour à %s</string>
+    <string name="widget_data_from">données de %s</string>
+    <string name="widget_no_train">Aucun train à venir</string>
+    <string name="error_no_key">Ajoutez votre clé d\'API dans l\'appli</string>
+    <string name="error_bad_key">Clé d\'API refusée</string>
+    <string name="error_quota">Quota d\'API du jour atteint</string>
+    <string name="error_network">Hors ligne</string>
+    <string name="error_server">Service indisponible</string>
+    <string name="refresh">Actualiser</string>
+    <string name="cancelled">Supprimé</string>
+    <string name="in_minutes">dans %d min</string>
+    <string name="platform">Voie %s</string>
+
+    <!-- Notifications -->
+    <string name="channel_leave">Heure de partir</string>
+    <string name="channel_disruption">Retards et suppressions</string>
+    <string name="channel_platform">Voie annoncée</string>
+    <string name="notif_leave_title">Il est temps de partir · %1$s pour %2$s</string>
+    <plurals name="notif_leave_text">
+        <item quantity="one">%1$s part dans %2$d minute</item>
+        <item quantity="many">%1$s part dans %2$d minutes</item>
+        <item quantity="other">%1$s part dans %2$d minutes</item>
+    </plurals>
+    <string name="notif_delay_title">%1$s pour %2$s : retard de %3$d min</string>
+    <string name="notif_delay_text">Départ prévu à %s</string>
+    <string name="notif_ontime_title">%1$s pour %2$s : de nouveau à l\'heure</string>
+    <string name="notif_cancel_title">%1$s pour %2$s : supprimé</string>
+    <string name="notif_cancel_next">Train suivant à %s</string>
+    <string name="notif_cancel_none">Pas encore d\'autre train trouvé</string>
+    <string name="notif_platform_title">Voie %1$s · %2$s pour %3$s</string>
+    <string name="notif_platform_changed_title">Changement de voie : %1$s · %2$s pour %3$s</string>
+    <string name="action_done_today">Terminé pour aujourd\'hui</string>
+
+    <!-- App -->
+    <string name="settings">Réglages</string>
+    <string name="back">Retour</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer le trajet</string>
+    <string name="cancel">Annuler</string>
+    <string name="ok">OK</string>
+    <string name="add_trip">Ajouter un trajet</string>
+    <string name="new_trip">Nouveau trajet</string>
+    <string name="edit_trip">Modifier le trajet</string>
+    <string name="home_empty_title">Enregistrez votre trajet habituel</string>
+    <string name="home_empty_text">Choisissez votre gare de départ et votre destination. Le widget et les alertes suivent ce trajet.</string>
+    <string name="home_keys_missing">Les horaires en temps réel nécessitent une clé d\'API gratuite. Une minute suffit pour l\'obtenir.</string>
+    <string name="open_settings">Ajouter une clé d\'API</string>
+    <string name="home_widget_title">Affichez-le sur votre écran d\'accueil</string>
+    <string name="home_widget_text">Appuyez longuement sur l\'écran d\'accueil, choisissez Widgets, puis Prochain Train. Touchez le nom du trajet sur le widget pour passer d\'un trajet à l\'autre.</string>
+    <string name="add_widget">Ajouter le widget</string>
+    <string name="provider_sncf">SNCF · toute la France</string>
+    <string name="provider_idfm">Île-de-France · RER, métro, Transilien</string>
+    <string name="provider_sncf_short">SNCF</string>
+    <string name="provider_idfm_short">Île-de-France Mobilités</string>
+    <string name="from">Départ</string>
+    <string name="to">Arrivée</string>
+    <string name="search_station">Rechercher une gare</string>
+    <string name="change">Modifier</string>
+    <string name="swap">Inverser le sens</string>
+    <string name="no_results">Aucune gare trouvée</string>
+    <string name="search_needs_key">Ajoutez d\'abord la clé d\'API %s dans les réglages.</string>
+    <string name="search_failed">La recherche a échoué. Vérifiez votre connexion et votre clé d\'API.</string>
+    <string name="direct_only">Trains directs uniquement</string>
+    <string name="usual_time">Horaires habituels</string>
+    <string name="usual_time_help">Les alertes concernent les trains prévus dans ce créneau. Le widget s\'en sert aussi pour afficher ce trajet automatiquement.</string>
+    <string name="window_between">Entre</string>
+    <string name="window_and">et</string>
+    <string name="alerts">Alertes</string>
+    <string name="alerts_off">Alertes désactivées</string>
+    <string name="alert_leave">Heure de partir</string>
+    <string name="alert_leave_help">%d min avant le départ</string>
+    <string name="alert_delays">Retards et suppressions</string>
+    <string name="alert_platform">Voie annoncée</string>
+    <string name="alert_platform_sncf_note">Les données ouvertes de la SNCF n\'indiquent pas les voies : cette alerte ne fonctionne que pour les trajets en Île-de-France.</string>
+    <string name="keys_title">Clés d\'API</string>
+    <string name="keys_intro">Les horaires proviennent de deux services de données ouvertes gratuits. Chacun demande une clé personnelle, qui reste sur ce téléphone.</string>
+    <string name="key_sncf_label">Clé d\'API SNCF</string>
+    <string name="key_idfm_label">Clé d\'API Île-de-France Mobilités (PRIM)</string>
+    <string name="get_key">Obtenir une clé gratuite</string>
+    <string name="test_key">Tester</string>
+    <string name="key_ok">La clé fonctionne</string>
+    <string name="key_bad">Clé refusée</string>
+    <string name="key_unreachable">Service injoignable</string>
+    <string name="permissions_title">Autorisations</string>
+    <string name="perm_notifications_off">Les notifications sont désactivées : les alertes ne peuvent pas s\'afficher.</string>
+    <string name="perm_exact_off">Sans les alarmes exactes, Android peut afficher « Heure de partir » avec quelques minutes de retard.</string>
+    <string name="perm_all_good">Les notifications et les alarmes exactes sont autorisées.</string>
+    <string name="allow">Autoriser</string>
+</resources>
